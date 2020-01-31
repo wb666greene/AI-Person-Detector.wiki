@@ -1,6 +1,6 @@
-# Welcome to the AI-Person-Detector wiki!
 
-**Backstory:**
+# Backstory:
+
 I've been running video home security DVR software going back to Geovision on Windows 95 after I had an order of checks stolen from my mailbox and forged checks started showing up at stores around town.  
 
 I moved to  Zoneminder on Linux (Motion was another option but I found clearer installation instructions for Zoneminder at the time) when my Geovision system didn't survive the upgrade to Windows 2000 for lack of drivers.   These systems worked great except for a very high false alarm rate unless you have near total control of the lighting in the camera's field of view (which I did for the locations I placed cameras), otherwise its about impossible to get useful alerts from outdoor areas unless you can tolerate a high false alarm rate.  Even with my carefully chosen camera locations for Geovision and Zoneminder it literally did take years to get the motion detection parameters tweaked to avoid occasional floods of false alarms caused by unusual weather conditions. 
@@ -8,7 +8,7 @@ I moved to  Zoneminder on Linux (Motion was another option but I found clearer i
 
 When I retired in 2013 I wanted to replace my Zoneminder system with a full coverage HD (2 Mpixel) cameras covering a 360 degree view of our property.  Driveway ambushes and home invasions were becoming way too common on late night news crime reports, so some kind of "early warning" system became a priority.
 
-It happened that Costco had a nice close out price on a FLIR Lorex 12 camera HD-CVI system that might let me reuse my existing video cables.  This system works great for 24/7 or timed schedule recording, but its video motion detection was far inferior to the algorithms used in Zoneminder or Motion, so getting alerts pushed to me with a tolerable false alarm rate was clearly going to be impossible because all my new cameras would be looking "outdoors".
+It happened that Costco had a nice close-out price on a FLIR Lorex 12 camera HD-CVI system that might let me reuse my existing video cables.  This system works great for 24/7 or timed schedule recording, but its video motion detection was far inferior to the algorithms used in Zoneminder or Motion, so getting alerts pushed to me with a tolerable false alarm rate was clearly going to be impossible because all my new cameras would be looking "outdoors".
    
 My solution was to fire up the old Zoneminder system when I left the house for Email alerts if key areas detected intrusion, and let the Lorex system record everything going on outside 24/7.  Actually I got a pre-paid burner phone and used the provider's Email-to-SMS gateway to get timely "push" alerts and then open the Email to see the captured "snapshots" which I generally didn't do if it was around the time of the usual mail or FedEx or UPS deliveries.  This was a far from ideal solution, but better than nothing.  Inconvenient, but functional and in need of improvement as it doesn't supply the early warning I desired, which this project does now supply.
 
@@ -25,4 +25,10 @@ This blog post was my "Rosetta Stone" breakthrough --  https://www.pyimagesearch
 
 I quickly modified his python script to accept jpg snapshot images transferred to one of my Raspberry Pi systems from the Lorex (already running as part of my OpenCV work) instead of the live video stream from the PiCamera and had a usefully working system in a couple of days.  After about a week of testing with us just going on about our business (no alerts sent, just collecting input images and "people detected" outputs and comparing via "slide show" software) with near zero false alarm rate and inconsequential false negative rate (the next frame got it right!), I realized I had something of possibly great generality that needed to be shared!  
 
+My initial version is here: https://github.com/wb666greene/SecurityDVR_AI_addon
+
+Second version supporting OpenVINO and the NCS/NCS2 is here: 
+https://github.com/wb666greene/AI_enhanced_video_security
+
+This is my third version that adds Coral TPU support and uses the much improved AI of MobilenetSSD-v2_coco.
 
