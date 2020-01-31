@@ -1,1 +1,1 @@
-Welcome to the AI-Person-Detector wiki!
+# Welcome to the AI-Person-Detector wiki!
