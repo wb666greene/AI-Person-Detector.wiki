@@ -1,0 +1,7 @@
+# Some comments on cameras I've used:
+
+[5 Mpixel Indoor PTZ ~$100](https://smile.amazon.com/Motorized-Varifocal-VK-IMBA8-ZSA-Compatible-Hikvision/dp/B07VZVYZYJ/ref=sr_1_3?keywords=4K%2BUHD%2Bzoom%2Bcamera&qid=1580588158&sr=8-3&th=1)
+Not outdoor rated, but I wanted to play with PTZ.  The zoom/autofocus yield great images, seems to go to slow shutter speeds to try and keep color images with dull lighting making it prone to motion blur on moving persons.  This doesn't seem to hurt the AI detection.  If someone is not supposed to be there the alert is all you need, but deciding if its person A or person B before taking action, might be difficult.  The Pan and Tilt is likely too jerky and slow for tracking, but it sure is nice to only go up on a ladder once to install and setup a camera!  Other than not being outdoor rated, the largest negative is the Onvif snapshot is lame D1 resolution, so it'll need to use rtsp streaming.
+
+[4K UHD (8 Mpixel) 4X power zoom ~$120](https://smile.amazon.com/Motorized-Varifocal-VK-IMBA8-ZSA-Compatible-Hikvision/dp/B07VWQLNXR/ref=sr_1_3?keywords=4K%2BUHD%2Bzoom%2Bcamera&qid=1580588158&sr=8-3&th=1)
+I've not actually used this one, but its from the same company as the above camera, gaining better resolution but losing the Pan and Tilt.  The narrower the field of view, the more cameras you'll need to cover the area, but the higher the likelyhood of getting an image of sufficient quality for a Police identification.
