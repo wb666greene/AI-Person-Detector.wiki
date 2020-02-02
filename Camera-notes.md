@@ -13,6 +13,10 @@
 ![Reolink 5 Mpixel POE 4X zoom netcam at max zoom](https://github.com/wb666greene/AI-Person-Detector/blob/master/sample/Reolink_5Mp_zoom.jpg)
 Note that the 5 Mpixel camera at 4X max zoom is clear enough to read the license plate, so I've blacked it out, with the others you can't read the plate.
 
+If you want images for facial recognition and/or Police ID, IMHO your resolution - field of view trade off starts at 5 Mpixel and 4X zoom (~12mm lens), compare these two examples, top 5Mp ~12mm, bottom 4K ~3.6mm:
+![BadNeighbor5MPzoom](https://github.com/wb666greene/AI-Person-Detector/blob/master/sample/BadNeighbor.jpg)
+![BadNeighbor4K](https://github.com/wb666greene/AI-Person-Detector/blob/master/sample/BadNeighbor4K.jpg)
+
 # Some comments on cameras I've used:
 [4K UHD (8 Mpixel) POE 4mm ~$130](https://smile.amazon.com/UltraHD-3840%C3%972160-Security-Original-DS-2CD2085FWD-I/dp/B07RXPCRCF/ref=sr_1_1?keywords=network+camera+model+DT085&qid=1580591216&s=electronics&sr=1-1)
 
