@@ -37,10 +37,10 @@ To supply Power Over Ethernet you need a POE switch or injector.  For one or two
 Least expensive way to get started, great for a camera or two but you'll quickly run out of places to plug them in.
 
 [4-port POE Switch](https://www.amazon.com/gp/product/B075G2PM17/ref=ppx_yo_dt_b_asin_title_o08_s01ie=UTF8&psc=1)
-This is about ideal for a four camera setup, 4 POE ports, and two Ethernet uplink ports -- one for the AI Host computer, the other to your router for sending push notifications.
+This is about ideal for a four camera setup, 4 POE ports, and two Ethernet up-link ports -- one for the AI Host computer, the other to your router for sending push notifications.
 
 [8-port POE switch](https://www.amazon.com/gp/product/B075FZQX14/ref=ppx_yo_dt_b_asin_title_o08_s02ie=UTF8&psc=1)
-One of the best I've found.  "Industrial" temperature rating so it should be fine in a garage or attic.  Has Gibabit uplink port.
+One of the best I've found.  "Industrial" temperature rating so it should be fine in a garage or attic.  Has Gigabit up-link port.
 
 **But if you want 24/7 recording** get a net DVR instead of a POE switch, they provide the POE function and "solve" the continuous recording problem with minimal hassle.  The AI makes the 24/7 recordings much more useful by providing the timestamps for where in the video to look.
 
