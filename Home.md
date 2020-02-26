@@ -1,4 +1,7 @@
 # Welcome to the AI-Person-Detector wiki!
+**The system in live action:**
+[7 UHD and 8 HD cameras live display as person walks past.](https://youtu.be/nUatA9-DWGY)
+
 
 **Here is my motivation:**
 
