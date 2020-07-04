@@ -38,6 +38,9 @@ This installs the extra python modules that I used.
        >  npm install --global --production windows-build-tools  (optional, I didn't do it)
 
        >  npm install -g --unsafe-perm node-red
+    - Start node-red from the same command window with:
+       > node-red
+    - Close the command windwow to exit node-red, this creates the .node-red directory.
 
     - Install a nodejs package that I use in a function node:
        >  cd .node-red
@@ -47,7 +50,7 @@ This installs the extra python modules that I used.
     - Edit: .node-red/settings.js  to functionGlobalContext: {} add: 
        > insidePolygon:require('point-in-polygon')
 
-    - Start node-red from the same command window with:
+    - Start node-red again from a new command window with:
        >  node-red
 
     - Open Chrome or Chromium (Edge probably works too) browser tab and connect to: http://localhost/1880
