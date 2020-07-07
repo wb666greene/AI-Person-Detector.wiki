@@ -80,6 +80,9 @@ This installs the extra python modules that I used.
 
     - Install the Visual Studio C runtime redistributable if you don't already have it (VC_redist.x64.exe):
       https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
+    - Install the edgetpu Python module (see https://coral.ai/software#edgetpu-python-api):
+      > pip install https://dl.google.com/coral/edgetpu_api/edgetpu-2.14.0-cp37-cp37m-win_amd64.whl
+
     - Plug in the Coral TPU USB Accelerator.
 
 
