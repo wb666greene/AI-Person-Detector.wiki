@@ -15,3 +15,5 @@ But we need "wake you up in the middle of the night" and "drop what you are doin
 [Camera Notes & Example Images](https://github.com/wb666greene/AI-Person-Detector/wiki/Camera-notes)
 
 [Its Not Perfect](https://github.com/wb666greene/AI-Person-Detector/wiki/Its-Not-Perfect)
+
+[Windows 10 TPU Instructions](https://github.com/wb666greene/AI-Person-Detector/wiki/NEW!-Windows-10-support-for-TPU)
